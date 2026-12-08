@@ -74,7 +74,7 @@ Everything profiled for Cinemark Holdings is published on APIs.io rather than in
 
 ### APIs (1)
 
-- [Cinemark Holdings API](https://apis.io/apis/cinemark-holdings/cinemark-holdings-api/) — Cinemark Holdings API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-07); not the provider's own document.
+- [Cinemark Holdings API](https://apis.io/apis/cinemark-holdings/cinemark-holdings-api/) — Cinemark Holdings API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
